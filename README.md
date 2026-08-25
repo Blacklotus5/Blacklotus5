@@ -6,7 +6,7 @@ Welcome to my GitHub profile! I'm a B.Tech Electronics and Communication Enginee
 
 ### 💻 About Me
 
-* 🎓 **Education:** B.Tech in Electronics and Communication Engineering, Gati Shakti Vishwavidyalaya (2024–2028) | CGPA: 8.92
+* 🎓 **Education:** B.Tech in Electronics and Communication Engineering, Gati Shakti Vishwavidyalaya (2024–2028)
 * 🎯 **Core Focus:** Embedded Systems (STM32), Digital Signal Processing (DSP), FPGA/Digital Logic, and Robotics
 * 🖥️ **Personal Site:** [blacklotus5.github.io](https://blacklotus5.github.io)
 * 📬 **Reach Me:** [LinkedIn](https://linkedin.com/in/archit-singh-chauhan-a478a3328) | [Email](mailto:archit.chauhan_btech24@gsv.ac.in)
@@ -48,15 +48,3 @@ Welcome to my GitHub profile! I'm a B.Tech Electronics and Communication Enginee
   * Interactive GUI tool built with Python (Tkinter & Matplotlib) utilizing OOP principles to simulate and visualize RLC circuit behavior.
 
 ---
-
-### 🏆 Extracurriculars & Honors
-
-* 🥉 **Hult Prize 2025:** Ranked **6th out of 20 teams** in the campus round.
-* 🏅 **VSI I-TOPS 2025:** Ranked in the **Top 100 teams** out of 1,000+ national participants.
-
----
-
-### 📊 GitHub Stats
-
-![Archit's GitHub stats](https://github-readme-stats.vercel.app/api?username=Blacklotus5&show_icons=true&theme=dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Blacklotus5&layout=compact&theme=dark)
